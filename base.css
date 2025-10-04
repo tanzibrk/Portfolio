@@ -1,0 +1,76 @@
+body, h1, h2, h3, p, ul, li {
+  margin: 0;
+  padding: 0;
+}
+
+/* Page basics */
+body {
+  font-family: Arial, Helvetica, sans-serif; /* easy-to-read font */
+  line-height: 1.6;                          /* nice breathing room */
+  margin: 0;
+  background-color: #3a0303;                 /* soft light gray */
+  color: #ffffff;                               /* softer text color */
+}
+
+/* Header (top bar) */
+header {
+  background-color: #004080;   /* navy blue */
+  padding: 10px 0;
+}
+
+/* Navigation menu */
+header nav ul {
+  list-style: none;     /* no bullets */
+  text-align: center;   /* center links */
+}
+
+header nav li {
+  display: inline-block; /* put links side by side */
+  margin: 0 15px;
+}
+
+header nav a {
+  color: white;                /* white text */
+  text-decoration: none;       /* remove underline */
+  font-weight: bold;
+  transition: 0.3s;            /* smooth hover */
+}
+
+header nav a:hover {
+  text-decoration: underline;  /* underline on hover */
+  color: #ffcc00;              /* yellow hover effect */
+}
+
+/* Main content area */
+main {
+  max-width: 800px;   /* limit width for readability */
+  margin: 20px auto;  /* center on page */
+  padding: 0 15px;    /* spacing for small screens */
+}
+
+h1, h2, h3 {
+  margin-bottom: 10px;
+  color: #004080;    /* match header color */
+}
+
+p {
+  margin-bottom: 15px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  background-color: #222; /* dark footer */
+  color: white;
+  padding: 15px 0;
+  margin-top: 20px;
+  font-size: 0.9em;
+}
+
+/* Images */
+img {
+  max-width: 100%;   /* keep images responsive */
+  height: auto;
+  display: block;
+  margin: 10px auto; /* center them */
+}
